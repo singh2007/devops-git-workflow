@@ -1,0 +1,24 @@
+# Environment & secrets
+.env
+*.local
+
+# Logs & temporary files
+logs/*.log
+*.tmp
+*.bak
+*.swp
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
